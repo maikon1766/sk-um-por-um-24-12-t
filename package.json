@@ -1,0 +1,51 @@
+{
+  "name": "sk-um-por-um-24-12-t",
+  "version": "1.0.0",
+  "description": "SK-Um-por-Um-24-12-T",
+  "author": "Maikon",
+  "private": true,
+  "main": "electron/main.cjs",
+  "portaDoPrograma": 7730,
+  "devDependencies": {
+    "electron": "33.2.1",
+    "electron-builder": "25.1.8"
+  },
+  "build": {
+    "appId": "com.maikon1766.skumporum2412t.pc",
+    "productName": "SK-Um-por-Um-24-12-T",
+    "executableName": "sk-um-por-um-24-12-t",
+    "directories": {
+      "output": "release"
+    },
+    "asar": false,
+    "files": [
+      "**/*",
+      "!android/**",
+      "!.github/**",
+      "!release/**",
+      "!exe/**",
+      "!node_modules/.cache/**",
+      "!*.zip",
+      "!.sk/**",
+      "!apk.config.json"
+    ],
+    "win": {
+      "target": [
+        "nsis",
+        "portable"
+      ],
+      "icon": "icons/icon-512.png"
+    },
+    "nsis": {
+      "oneClick": true,
+      "perMachine": false,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "SK-Um-por-Um-24-12-T",
+      "artifactName": "sk-um-por-um-24-12-t-Instalar.exe"
+    },
+    "portable": {
+      "artifactName": "sk-um-por-um-24-12-t-sem-instalar.exe"
+    }
+  }
+}
